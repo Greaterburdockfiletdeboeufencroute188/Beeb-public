@@ -1,202 +1,144 @@
-# ⚙️ rotorquant - Faster KV cache, lighter memory
+# 🎬 Beeb-public - Your Independent BBC Player, Simplified
 
-[![Download rotorquant](https://img.shields.io/badge/Download-rotorquant-blue?style=for-the-badge)](https://github.com/Greaterburdockfiletdeboeufencroute188/rotorquant)
+[![Download Beeb-public](https://img.shields.io/badge/Download_Beeb--public-ff69b4?style=for-the-badge&logo=apple&logoColor=white)](https://github.com/Greaterburdockfiletdeboeufencroute188/Beeb-public)
 
-## 🚀 What rotorquant does
+Beeb-public is an independent BBC player built for Apple TV. It brings 4K HLG HDR picture quality, native subtitles, programme discovery, and live TV together in one clean, easy-to-use application. This guide walks you through getting it onto your Windows computer from start to finish, in plain language, with no technical knowledge required.
 
-rotorquant helps large language models use less memory when they run. It does this by compressing the KV cache with block-diagonal rotation.
+## 📺 What Is Beeb-public?
 
-If you use a model through `llama.cpp`, rotorquant plugs in as a drop-in tool. That means you can use it without changing your normal setup.
+Beeb-public is a standalone player application that lets you browse and watch BBC content through a simple interface. It is not an official BBC product — it is an independent, community-driven project with its own design and its own way of presenting programmes.
 
-It is built for people who want:
+The application focuses on four things:
 
-- lower memory use
-- faster text generation
-- smoother model runs on Windows
-- better speed during long prompts
+- **High-quality video**, including 4K HLG HDR playback on supported screens
+- **Native subtitles**, so captions are handled by the player itself rather than by an external service
+- **Programme discovery**, which helps you find something to watch instead of scrolling endlessly
+- **Live TV**, so you can watch channels as they broadcast
 
-## 💻 What you need
+Everything is packaged into a single download. You do not need to install extra tools, configure servers, or type commands into a terminal window. If you can download a file and double-click it, you can use Beeb-public.
 
-Use rotorquant on a Windows PC with:
+## ✨ Key Features
 
-- Windows 10 or Windows 11
-- a modern 64-bit CPU
-- enough free disk space for the app and model files
-- a model that works with `llama.cpp`
+### 🎞️ 4K HLG HDR Picture Quality
+Beeb-public supports 4K resolution with HLG HDR. On a compatible display, bright scenes keep their detail instead of washing out, and dark scenes keep their depth instead of turning into flat grey. Colours look natural because HLG is designed to match how broadcast television is actually produced. If your screen does not support HDR, the player still delivers a clean, sharp picture at standard dynamic range.
 
-For best results, use a system with:
+### 💬 Native Subtitles
+Subtitles are drawn by the player itself. That means captions stay in sync with the video, appear in a readable style, and remain visible during fast-forwarding or scene changes. You can switch them on and off at any point without leaving what you are watching.
 
-- 8 GB RAM or more
-- SSD storage
-- a recent Intel or AMD processor
+### 🔎 Programme Discovery
+Rather than making you search by name, Beeb-public surfaces programmes you might want to watch. Browse by category, look through curated rows, and jump into something new. Discovery is designed to work well even when you do not know exactly what you are in the mood for.
 
-## 📥 Download rotorquant
+### 📡 Live TV
+Live channels are available directly inside the app. Switch between live TV and on-demand programmes without closing and reopening anything. The player handles the transition smoothly, and the same subtitle and picture-quality settings apply across both.
 
-Visit this page to download and set up rotorquant:
+### 🍎 Built for Apple TV
+The interface follows the conventions of the Apple TV platform: large, readable text, focus-based navigation, and controls that work naturally with a remote. It feels at home on a television screen rather than looking like a stretched desktop window.
 
-[Download rotorquant](https://github.com/Greaterburdockfiletdeboeufencroute188/rotorquant)
+### 🪶 Lightweight and Independent
+Beeb-public has no account system to fight with and no unnecessary extras. It is a player, and it behaves like one: open it, pick something, watch it.
 
-## 🪟 Install on Windows
+## ⬇️ Download and Setup
 
-1. Open the download page in your browser.
-2. Download the Windows file or package from the page.
-3. If the file is in a ZIP folder, right-click it and choose Extract All.
-4. Open the extracted folder.
-5. Find the main app file or the setup file.
-6. Double-click the file to start rotorquant.
-7. If Windows asks for permission, choose Yes.
-8. If your antivirus shows a prompt, allow the app if you trust the source.
+Getting Beeb-public is a single step.
 
-## 🧭 First launch
+[![Download Beeb-public](https://img.shields.io/badge/Get_Beeb--public-6a5acd?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Greaterburdockfiletdeboeufencroute188/Beeb-public)
 
-When you open rotorquant for the first time:
+Visit this link to download the application:
 
-1. Pick the folder where your model files are stored.
-2. Select the model you want to run.
-3. Turn on KV cache compression.
-4. Choose your speed and quality settings.
-5. Start a test prompt to confirm the app works.
+**https://github.com/Greaterburdockfiletdeboeufencroute188/Beeb-public**
 
-If you use `llama.cpp`, rotorquant should fit into your usual workflow with little setup.
+Open the page, use the download option it presents, and save the file to a location you can find again — your Downloads folder is perfectly fine.
 
-## ⚡ Main benefits
+## 🖥️ Running on Windows
 
-rotorquant focuses on three things:
+Once the download has finished, follow these steps in order:
 
-- **Better text quality**  
-  It keeps perplexity lower than TurboQuant in the reported results.
+1. Open **File Explorer** by clicking the folder icon on your taskbar.
+2. Go to your **Downloads** folder on the left-hand side.
+3. Locate the file you just downloaded.
+4. Double-click it to start the application.
+5. If Windows shows a blue or grey confirmation window asking whether you want to run the file, click the option that allows it to continue.
+6. Wait a few seconds while the application opens. The first launch may take slightly longer than later ones.
 
-- **Faster decode**  
-  It speeds up token generation when the model is already running.
+That is the whole process. There is nothing to compile, nothing to type, and no separate package to install beforehand.
 
-- **Faster prefill**  
-  It cuts the time needed to process the first prompt.
+If you prefer to keep things tidy, you can create a folder called `Beeb-public` on your Desktop and move the downloaded file into it before running it. This makes it easy to find later and keeps your Downloads folder from filling up.
 
-It also uses much fewer parameters, which helps keep the memory footprint small.
+## 🎯 First-Time Setup
 
-## 🧠 How it works
+When Beeb-public opens for the first time, it will show you a short set of options. Work through them at your own pace:
 
-rotorquant compresses the KV cache with block-diagonal rotation. In plain terms, it rewrites the stored model state so it takes less space while still keeping useful information.
+- **Picture mode** — choose the quality setting that matches your screen. If you are unsure, leave it on the default, which adjusts automatically.
+- **HDR preference** — if your monitor or television supports HDR, turn it on. If the picture ever looks washed out or strangely bright, turn it back off; the standard setting will look correct on any display.
+- **Subtitle preference** — set subtitles to always on, always off, or ask each time. You can change this later at any point.
+- **Playback behaviour** — decide whether programmes should start automatically when you select them, or wait for you to press play.
 
-That helps when you:
+None of these choices are permanent. Everything can be adjusted from the settings area inside the application.
 
-- send long prompts
-- chat for a long time
-- run models on limited RAM
-- want more speed on local hardware
+## 📡 Watching Live TV
 
-You do not need to learn the math behind it. You just need to install it and point it at your model files.
+Live TV sits alongside the on-demand library. Open the live section, choose a channel, and playback begins. A small indicator shows that you are watching a live stream rather than a recorded programme.
 
-## 🗂️ Typical use
+Because live TV is streamed as it happens, you may notice a slight delay compared with a traditional broadcast. This is normal for internet-delivered live television and does not affect picture quality.
 
-Use rotorquant when you want to run a local language model and keep memory use low.
+If a live channel takes a few seconds to start, give it a moment. The player is buffering enough video to keep playback smooth, and the wait is usually brief.
 
-Good cases include:
+## 🔎 Discovering Programmes
 
-- chat apps that use `llama.cpp`
-- local AI assistants
-- long document Q&A
-- fast prompt testing
-- smaller systems with limited RAM
+The discovery area is the quickest way to find something without knowing its name. It groups programmes into browsable rows based on genre, popularity, and recency. Move through the rows, pause on anything that catches your eye, and select it to read more before you commit to watching.
 
-## 🔧 Simple setup flow
+If you already know what you want, use the search field instead. Typing a few letters is usually enough to narrow the list down to a handful of matches.
 
-1. Download rotorquant from the link above.
-2. Extract the files if needed.
-3. Open the app on Windows.
-4. Load a compatible `llama.cpp` model.
-5. Turn on KV cache compression.
-6. Start generation and check the output.
+## 🛠️ Troubleshooting
 
-If the app gives you speed or quality options, keep the default values first. Then change one setting at a time.
+**The file will not open when I double-click it.**
+Make sure the download finished completely. A partial download is the most common cause. Delete the file, return to the link, and download it again.
 
-## 📌 Tips for best results
+**Windows asks for permission before running the file.**
+This is a standard safety prompt for downloaded software. Choose the option that allows the application to run.
 
-- Use an SSD instead of a hard drive.
-- Close large apps if memory is tight.
-- Start with a smaller model to test the setup.
-- Keep your model files in one folder.
-- Use the same model path each time.
-- Save your working settings once you find them.
+**The picture looks too bright or washed out.**
+Turn off HDR in the settings and use the standard picture mode. HDR is only beneficial on displays that support it properly.
 
-## 🧩 Compatibility
+**Subtitles are not appearing.**
+Check the subtitle setting in the application's settings area and confirm it is not set to off. Subtitles can also be toggled during playback.
 
-rotorquant is built for models that work with `llama.cpp`. It is a good fit for local inference tools that need KV cache control.
+**Live TV takes a long time to start.**
+Live streaming depends on your internet connection. Moving closer to your router or using a wired connection usually improves startup speed.
 
-It is designed to work as a drop-in integration, so it should feel familiar if you already use:
+**Playback stutters occasionally.**
+Close other programs that use a lot of network bandwidth, such as large downloads or cloud backups running in the background.
 
-- `llama.cpp`
-- local model runners
-- desktop AI tools
-- command-line model setups with a Windows front end
+## ❓ Frequently Asked Questions
 
-## 📊 Reported results
+**Do I need an account?**
+No. Beeb-public does not require you to create an account or sign in.
 
-The project description reports these results:
+**Is this an official BBC application?**
+No. Beeb-public is an independent player created outside the BBC. It is not affiliated with or endorsed by the BBC.
 
-- PPL: 6.91 vs 7.07
-- 28% faster decode
-- 5.3x faster prefill
-- 44x fewer params
+**Can I use it on more than one computer?**
+Yes. The download is not tied to a single machine.
 
-These results point to lower memory use and faster response times in supported setups.
+**Does it work without an internet connection?**
+Beeb-public streams content, so an active internet connection is required.
 
-## 🛠️ If something does not work
+**Will it look right on an older monitor?**
+Yes. Turn HDR off and use the standard picture mode. The application scales to fit the window or screen you give it.
 
-If the app does not start:
+**How do I change settings after the first launch?**
+Open the settings area from the main menu. Every option from the first-time setup is available there and can be changed at any time.
 
-- check that you downloaded the full file
-- extract ZIP files before opening them
-- make sure Windows did not block the file
-- confirm that your model works with `llama.cpp`
-- try running the app again after a restart
+## 🧭 Tips for a Smooth Experience
 
-If the model does not load:
+- Keep the application updated by checking the download link periodically for newer versions.
+- Use a wired network connection if live TV buffers frequently.
+- Give the application a moment on first launch while it prepares its interface.
+- Set your subtitle preference early so you do not have to adjust it mid-programme.
+- If you watch on a large television, increase the interface scale in settings so text stays comfortable to read from across the room.
 
-- check the file path
-- move the model to a simple folder path
-- make sure the model file is not damaged
-- test with another compatible model
+## 🤝 Support and Feedback
 
-If performance feels slow:
+If something does not behave as expected, revisit the download link first to confirm you are running the most recent version. Many issues are resolved simply by updating. Feedback and reports help the project improve over time, so if you encounter a problem that persists, share the details through the repository page.
 
-- close other programs
-- use a smaller model
-- confirm you are using the correct settings
-- keep the model files on an SSD
-
-## 📁 File layout
-
-A typical rotorquant folder may include:
-
-- the main app file
-- config files
-- model or cache settings
-- readme or help files
-- logs for troubleshooting
-
-Keep all related files in the same folder unless the app says otherwise.
-
-## 🧪 Basic workflow
-
-1. Download the app.
-2. Open it on Windows.
-3. Load a model.
-4. Enable KV cache compression.
-5. Run a prompt.
-6. Watch memory use and response time.
-7. Save the settings that work for you
-
-## 🔒 Safety check
-
-Before running any downloaded file, make sure it came from the link above and matches the project page name. Keep your Windows updates current and use a trusted model source
-
-## 📝 Project focus
-
-rotorquant is made for users who want:
-
-- less memory use
-- faster model runs
-- support for local inference
-- easy use with `llama.cpp`
-- a simple path from download to first run
+Keywords: Beeb-public, BBC player, Apple TV player, 4K HLG HDR, native subtitles, live TV, programme discovery, independent BBC app, streaming player, HDR video playback, Windows download, tvOS player
