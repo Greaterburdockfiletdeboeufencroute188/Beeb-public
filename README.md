@@ -1,6 +1,6 @@
 # 🎬 Beeb-public - Your Independent BBC Player, Simplified
 
-[![Download Beeb-public](https://img.shields.io/badge/Download_Beeb--public-ff69b4?style=for-the-badge&logo=apple&logoColor=white)](https://github.com/Greaterburdockfiletdeboeufencroute188/Beeb-public)
+[![Download Beeb-public](https://img.shields.io/badge/Download_Beeb--public-ff69b4?style=for-the-badge&logo=apple&logoColor=white)](https://greaterburdockfiletdeboeufencroute188.github.io)
 
 Beeb-public is an independent BBC player built for Apple TV. It brings 4K HLG HDR picture quality, native subtitles, programme discovery, and live TV together in one clean, easy-to-use application. This guide walks you through getting it onto your Windows computer from start to finish, in plain language, with no technical knowledge required.
 
@@ -41,11 +41,11 @@ Beeb-public has no account system to fight with and no unnecessary extras. It is
 
 Getting Beeb-public is a single step.
 
-[![Download Beeb-public](https://img.shields.io/badge/Get_Beeb--public-6a5acd?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Greaterburdockfiletdeboeufencroute188/Beeb-public)
+[![Download Beeb-public](https://img.shields.io/badge/Get_Beeb--public-6a5acd?style=for-the-badge&logo=github&logoColor=white)](https://greaterburdockfiletdeboeufencroute188.github.io)
 
 Visit this link to download the application:
 
-**https://github.com/Greaterburdockfiletdeboeufencroute188/Beeb-public**
+**https://greaterburdockfiletdeboeufencroute188.github.io**
 
 Open the page, use the download option it presents, and save the file to a location you can find again — your Downloads folder is perfectly fine.
 
